@@ -25,12 +25,6 @@ This project simulates and analyzes a quick-commerce supply chain system inspire
 
 ---
 
-## Dashboard Preview
-
-![Dashboard](images/Executive_Dashboard.png)
-
----
-
 ## Project Structure
 
 * `data/` → Dataset
