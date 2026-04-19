@@ -27,7 +27,7 @@ This project simulates and analyzes a quick-commerce supply chain system inspire
 
 ## Dashboard Preview
 
-![Dashboard](images/dashboard_preview.png)
+![Dashboard](images/Executive_Dashboard.png)
 
 ---
 
